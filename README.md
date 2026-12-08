@@ -248,15 +248,26 @@ plt.show()
 
 <img width="367" height="557" alt="image" src="https://github.com/user-attachments/assets/435f21cc-8643-4a9c-9e01-2292cdc37d96" />
 
+
+
 <img width="297" height="527" alt="image" src="https://github.com/user-attachments/assets/8187d1fd-7860-4d23-9d01-ff4512a8042f" />
+
+
 
 <img width="293" height="525" alt="image" src="https://github.com/user-attachments/assets/5e1fdbc1-0b4b-448f-a43f-b1fb7722ab9d" />
 
+
+
 <img width="310" height="531" alt="image" src="https://github.com/user-attachments/assets/512cb618-f4f8-4ecc-8112-fc24f023293d" />
+
+
 
 <img width="431" height="531" alt="image" src="https://github.com/user-attachments/assets/4d96c10d-3a6b-4845-b360-fa9b25ea331f" />
 
-![Uploading image.png…]()
+
+
+<img width="440" height="537" alt="image" src="https://github.com/user-attachments/assets/5e926136-4f58-4351-a706-5ee7b113cc25" />
+
 
 
 # Result
